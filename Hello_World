@@ -1,0 +1,35 @@
+print("Hello, World!")
+print("How are you")
+
+if 5 > 2:
+	print("I am fine") 
+
+#This is a comment 
+
+"""
+This is a comment
+written in
+more than just one line
+""" 
+
+x = "John" 
+
+# x = 50 if its a numerical value
+
+x = "John"
+# is the same as
+x = 'John'
+
+myvar = 5
+print(type(myvar))
+ 
+"""
+All of these are legal:
+
+my_var ✅
+
+Myvar ✅
+
+_myvar ✅
+
+"""
